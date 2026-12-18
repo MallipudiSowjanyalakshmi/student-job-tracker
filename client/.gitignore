@@ -1,0 +1,13 @@
+# Client
+client/
+
+# Server
+server/
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
