@@ -181,9 +181,6 @@ Trackwise provides a simple way for students to manage their job applications an
 ### Home Page
 ![Home Page](home.png)
 
-### Registration Page
-![Registration](register.png)
-
 ### Login Page
 ![Login](login.png)
 
@@ -191,4 +188,4 @@ Trackwise provides a simple way for students to manage their job applications an
 ![Dashboard](dashboard.png)
 
 ### Applications Page
-![Applications](applications.png)
+![Applications](application.png)
