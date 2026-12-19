@@ -175,3 +175,20 @@ Trackwise provides a simple way for students to manage their job applications an
 **Project Name:** Trackwise – Student Job Application Tracker
 
 **Development Stack:** MERN Stack
+
+## Screenshots
+
+### Home Page
+![Home Page](home.png)
+
+### Registration Page
+![Registration](register.png)
+
+### Login Page
+![Login](login.png)
+
+### Dashboard
+![Dashboard](dashboard.png)
+
+### Applications Page
+![Applications](applications.png)
